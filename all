@@ -103,7 +103,12 @@ end
 
 local ScriptId = GameConfig.id
 
+-- Initialize the Luarmor API as the original keyless path does.
+local LuarmorApi = loadstring(game:HttpGet("https://sdkapi-public.luarmor.net/library.lua"))()
+LuarmorApi.script_id = ScriptId
+getgenv().luarmor_api = LuarmorApi
+
 local LoaderUrl = "https://api.luarmor.net/files/v4/loaders/" .. ScriptId .. ".lua"
 
--- Key system removed.
+-- Key system removed; load the game script directly.
 loadstring(game:HttpGet(LoaderUrl))()
