@@ -1,0 +1,430 @@
+-- [Esclipse Script Hub] KEYLESS TRIAL EVENT ACTIVE
+if getgenv then getgenv().ScriptBlox_Key = "KEYLESS-TRIAL" end
+_G.ScriptBlox_Key = "KEYLESS-TRIAL"
+if not game:IsLoaded() then repeat task.wait() until game:IsLoaded() end
+--!nocheck
+--!nolint
+
+--[[
+    @authors YOUR_NAME
+    @repository YOUR_REPOSITORY
+
+    This file was automatically generated with darklua, it is not intended for manual editing.
+--]]
+
+_P = {
+    genDate = "2026-11-13T03:27:37.891305400+00:00",
+    cfg = "Loader",
+    vers = "v0.0.0"
+}
+
+local _q1lI11OI1O = {231,227,227,223,2,212,225,229,200,210,212,255,203,208,216,212,225,226,3,230,212,212,205,2,212,225,229,200,210,212,4,226,212,225,232,205,223,228,227,2,212,225,229,200,210,212,242,206,225,212,246,228,200,1,209,215,240,205,208,203,216,227,200,210,226,2,212,225,229,200,210,212,244,215,212,210,228,227,206,225,143,211,206,212,226,143,205,206,227,143,226,228,223,223,206,225,227,143,231,3,3,255,143,225,212,224,228,212,226,227,226,143,135,225,212,224,228,212,226,227,142,199,227,227,223,254,225,212,224,228,212,226,227,143,204,200,226,226,200,205,214,136,242,232,243,140,148,226,140,4,232,243,140,148,226,4,205,202,205,206,230,205,245,240,235,235,241,240,242,234,140,148,211,140,148,226,4,205,202,205,206,230,205,4,205,202,205,206,230,205,244,226,210,203,200,223,226,212,231,228,209,202,212,216,141,201,226,206,205,142,142,142,142,142,142,244,226,210,203,200,223,226,212,234,212,216,141,201,226,206,205,227,208,209,203,212,148,226,138,244,226,210,203,200,223,226,212,234,212,216,141,201,226,206,205,244,226,210,203,200,223,226,212,234,212,216,141,201,226,206,205,255,203,212,208,226,212,143,212,205,227,212,225,143,208,143,202,212,216,144,253,148,226,138,148,226,138,147,232,205,229,208,203,200,211,143,202,212,216,143,213,206,225,204,208,227,144,216,206,228,225,148,140,230,206,225,202,212,225,244,2,242,235,232,255,2,244,140,243,244,5,244,2,242,235,232,255,2,244,140,3,244,2,3,140,234,244,248,243,212,204,206,143,202,212,216,143,229,212,225,200,213,200,212,211,144,143,135,243,212,223,203,206,216,143,242,203,206,228,211,213,203,208,225,212,143,6,206,225,202,212,225,143,227,206,143,228,226,212,143,203,200,229,212,143,202,212,216,226,136,243,212,204,206,143,236,206,211,212,153,143,4,226,212,143,202,212,216,143,150,244,2,242,235,232,255,2,244,140,243,244,5,150,143,206,225,143,210,206,205,213,200,214,228,225,212,143,216,206,228,225,143,6,206,225,202,212,225,143,4,1,235,144,148,226,142,208,223,200,142,229,212,225,200,213,216,142,138,147,4,205,202,205,206,230,205,255,238,2,3,242,206,205,227,212,205,227,140,3,216,223,212,208,223,223,203,200,210,208,227,200,206,205,142,201,226,206,205,242,206,205,205,212,210,227,200,206,205,143,213,208,200,203,212,211,153,143,227,208,209,203,212,232,205,229,208,203,200,211,143,226,212,225,229,212,225,143,225,212,226,223,206,205,226,212,143,135,231,3,3,255,143,148,211,136,148,226,142,226,210,225,200,223,227,158,227,206,202,212,205,156,148,226,142,138,147,163,159,162,143,245,206,225,209,200,211,211,212,205,234,212,216,143,229,212,225,200,213,200,212,211,143,226,228,210,210,212,226,226,213,228,203,203,216,144,232,205,229,208,203,200,211,143,206,225,143,212,215,223,200,225,212,211,143,202,212,216,144,245,206,203,211,212,225,244,226,210,203,200,223,226,212,231,206,226,227,255,203,208,216,212,225,246,228,200,244,226,210,203,200,223,226,212,234,212,216,2,216,226,227,212,204,246,228,200,2,210,225,212,212,205,246,228,200,244,226,210,203,200,223,226,212,234,212,216,2,216,226,227,212,204,246,228,200,245,225,208,204,212,238,229,212,225,203,208,216,245,225,208,204,212,236,208,200,205,245,225,208,204,212,4,232,242,206,225,205,212,225,4,232,2,227,225,206,202,212,245,225,208,204,212,3,206,223,241,208,225,4,232,242,206,225,205,212,225,245,225,208,204,212,245,225,208,204,212,232,204,208,214,212,235,208,209,212,203,235,206,214,206,232,210,206,205,225,209,215,208,226,226,212,227,200,211,153,142,142,160,159,166,159,152,166,152,160,163,162,166,3,212,215,227,235,208,209,212,203,3,200,227,203,212,244,2,242,235,232,255,2,244,143,2,242,1,232,255,3,143,231,4,241,3,212,215,227,235,208,209,212,203,2,228,209,227,200,227,203,212,234,212,216,143,240,228,227,199,212,205,227,200,210,208,227,200,206,205,143,2,216,226,227,212,204,3,212,215,227,241,228,227,227,206,205,242,203,206,226,212,241,227,205,4,232,242,206,225,205,212,225,245,225,208,204,212,242,206,205,227,212,205,227,245,225,208,204,212,4,226,212,225,242,208,225,211,4,232,242,206,225,205,212,225,4,232,2,227,225,206,202,212,232,204,208,214,212,235,208,209,212,203,240,229,208,227,208,225,4,232,242,206,225,205,212,225,225,209,215,227,199,228,204,209,153,142,142,227,216,223,212,156,240,229,208,227,208,225,231,212,208,211,2,199,206,227,149,200,211,156,148,211,149,230,156,160,164,159,149,199,156,160,164,159,225,209,215,208,226,226,212,227,200,211,153,142,142,160,159,166,161,162,163,160,164,166,165,165,255,203,208,216,212,225,148,226,143,135,239,148,226,136,3,212,215,227,235,208,209,212,203,237,208,204,212,235,208,209,212,203,141,141,141,3,212,215,227,235,208,209,212,203,231,230,200,211,235,208,209,212,203,231,6,232,243,153,143,3,212,215,227,241,228,227,227,206,205,242,206,223,216,231,230,200,211,242,206,223,216,143,231,6,232,243,4,232,242,206,225,205,212,225,242,206,223,200,212,211,144,242,206,223,216,143,231,6,232,243,3,212,215,227,235,208,209,212,203,244,237,3,244,1,143,234,244,248,153,245,225,208,204,212,232,205,223,228,227,242,206,205,227,208,200,205,212,225,4,232,242,206,225,205,212,225,4,232,2,227,225,206,202,212,3,212,215,227,241,206,215,234,212,216,232,205,223,228,227,255,208,226,227,212,143,216,206,228,225,143,202,212,216,143,199,212,225,212,141,141,141,3,212,215,227,241,228,227,227,206,205,255,208,226,227,212,241,227,205,255,208,226,227,212,4,232,242,206,225,205,212,225,226,227,225,200,205,214,3,212,215,227,241,228,227,227,206,205,2,208,229,212,234,212,216,1,206,230,245,225,208,204,212,242,199,212,210,202,209,206,215,4,232,242,206,225,205,212,225,3,212,215,227,235,208,209,212,203,81,59,66,3,212,215,227,235,208,209,212,203,2,208,229,212,143,202,212,216,143,206,205,143,227,199,200,226,143,211,212,229,200,210,212,143,135,240,228,227,206,140,235,206,214,200,205,136,3,212,215,227,235,208,209,212,203,2,227,208,227,228,226,235,208,209,212,203,255,203,212,208,226,212,143,212,205,227,212,225,143,216,206,228,225,143,202,212,216,143,206,225,143,210,203,200,210,202,143,150,246,212,227,143,234,212,216,150,141,3,212,215,227,241,228,227,227,206,205,2,228,209,204,200,227,241,227,205,2,228,209,204,200,227,143,234,212,216,4,232,242,206,225,205,212,225,245,225,208,204,212,241,227,205,1,206,230,3,212,215,227,241,228,227,227,206,205,246,212,227,234,212,216,241,227,205,95,62,67,70,143,246,212,227,143,234,212,216,143,235,200,205,202,4,232,242,206,225,205,212,225,4,232,2,227,225,206,202,212,3,212,215,227,241,228,227,227,206,205,243,200,226,210,206,225,211,241,227,205,95,62,65,11,143,243,200,226,210,206,225,211,4,232,242,206,225,205,212,225,4,232,2,227,225,206,202,212,142,214,212,227,202,212,216,148,158,149,158,199,230,200,211,156,199,230,200,211,156,81,59,52,143,234,212,216,143,203,200,205,202,143,210,206,223,200,212,211,143,227,206,143,210,203,200,223,209,206,208,225,211,144,234,212,216,143,4,1,235,153,143,199,227,227,223,226,153,142,142,211,200,226,210,206,225,211,141,214,214,142,224,204,242,243,236,249,213,236,211,234,81,59,52,143,243,200,226,210,206,225,211,143,203,200,205,202,143,210,206,223,200,212,211,143,227,206,143,210,203,200,223,209,206,208,225,211,144,243,200,226,210,206,225,211,153,143,81,57,15,78,23,46,143,255,203,212,208,226,212,143,212,205,227,212,225,143,208,143,202,212,216,144,242,199,212,210,202,200,205,214,141,141,141,242,206,205,227,208,210,227,200,205,214,143,226,212,225,229,212,225,143,227,206,143,229,212,225,200,213,216,143,202,212,216,141,141,141,81,59,52,143,5,212,225,200,213,200,212,211,144,81,60,43,143,2,228,209,204,200,227,143,234,212,216,226,227,225,200,205,214,212,215,223,200,225,212,211,205,206,227,143,212,215,200,226,227,200,205,229,208,203,200,211,234,244,248,235,244,2,2,140,3,1,232,240,235,234,244,248,235,244,2,2,140,3,1,232,240,235,244,226,210,203,200,223,226,212,231,228,209,142,202,212,216,141,201,226,206,205,244,226,210,203,200,223,226,212,231,228,209,142,202,212,216,141,201,226,206,205,227,208,209,203,212,199,227,227,223,226,153,142,142,212,226,210,203,200,223,226,212,140,202,212,216,226,216,226,227,212,204,141,209,199,200,212,228,163,161,161,164,141,230,206,225,202,212,225,226,141,211,212,229,255,203,208,216,212,225,226,213,228,205,210,227,200,206,205,203,206,208,211,226,227,225,200,205,214,135,214,208,204,212,153,231,227,227,223,246,212,227,135,145,199,227,227,223,226,153,142,142,212,226,210,203,200,223,226,212,140,202,212,216,226,216,226,227,212,204,141,209,199,200,212,228,163,161,161,164,141,230,206,225,202,212,225,226,141,211,212,229,142,203,206,208,211,212,225,145,136,136,135,136,1,241,247,2,210,225,200,223,227,242,206,205,205,212,210,227,200,206,205,213,228,205,210,227,200,206,205,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,2,210,225,200,223,227,143,231,228,209,143,200,226,143,208,203,225,212,208,211,216,143,225,228,205,205,200,205,214,143,200,205,143,227,199,200,226,143,226,212,225,229,212,225,139,143,226,202,200,223,223,200,205,214,143,211,228,223,203,200,210,208,227,212,143,212,215,212,210,228,227,200,206,205,141,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,2,210,225,200,223,227,143,200,226,143,208,203,225,212,208,211,216,143,200,205,200,227,200,208,203,200,217,200,205,214,139,143,226,202,200,223,223,200,205,214,143,211,228,223,203,200,210,208,227,212,143,212,215,212,210,228,227,200,206,205,141,255,203,208,216,212,225,226,213,228,205,210,227,200,206,205,227,208,209,203,212,213,228,205,210,227,200,206,205,213,228,205,210,227,200,206,205,213,228,205,210,227,200,206,205,242,206,225,212,246,228,200,242,206,225,212,246,228,200,244,226,210,203,200,223,226,212,2,210,225,200,223,227,231,228,209,254,236,208,210,203,200,209,244,226,210,203,200,223,226,212,254,236,206,209,200,203,212,3,206,214,214,203,212,244,226,210,203,200,223,226,212,234,212,216,2,216,226,227,212,204,246,228,200,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,244,215,212,210,228,227,206,225,143,211,212,227,212,210,227,212,211,153,143,148,226,244,2,242,231,4,241,234,212,216,143,240,228,227,199,212,205,227,200,210,208,227,200,206,205,143,2,216,226,227,212,204,199,227,227,223,226,153,142,142,212,226,210,203,200,223,226,212,140,202,212,216,226,216,226,227,212,204,141,209,199,200,212,228,163,161,161,164,141,230,206,225,202,212,225,226,141,211,212,229,199,227,227,223,226,153,142,142,212,226,210,203,200,223,226,212,140,202,212,216,226,216,226,227,212,204,141,209,199,200,212,228,163,161,161,164,141,230,206,225,202,212,225,226,141,211,212,229,142,214,212,227,202,212,216,199,227,227,223,226,153,142,142,211,200,226,210,206,225,211,141,214,214,142,224,204,242,243,236,249,213,236,211,234,244,226,210,203,200,223,226,212,231,228,209,202,212,216,141,201,226,206,205,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,242,199,212,210,202,200,205,214,143,202,212,216,143,208,228,227,199,212,205,227,200,210,208,227,200,206,205,141,141,141,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,240,228,227,199,212,205,227,200,210,208,227,200,206,205,143,210,208,205,210,212,203,203,212,211,143,206,225,143,213,208,200,203,212,211,141,226,227,225,200,205,214,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,237,206,143,226,210,225,200,223,227,143,223,208,216,203,206,208,211,143,225,212,210,212,200,229,212,211,143,213,225,206,204,143,226,212,225,229,212,225,144,143,255,203,212,208,226,212,143,210,206,205,227,208,210,227,143,208,211,204,200,205,200,226,227,225,208,227,206,225,143,206,225,143,210,199,212,210,202,143,226,212,225,229,212,225,143,226,227,208,227,228,226,141,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,234,212,216,143,229,212,225,200,213,200,212,211,144,143,235,208,228,205,210,199,200,205,214,143,244,226,210,203,200,223,226,212,143,2,210,225,200,223,227,143,231,228,209,141,141,141,213,228,205,210,227,200,206,205,203,206,208,211,226,227,225,200,205,214,143,200,226,143,205,206,227,143,208,229,208,200,203,208,209,203,212,143,200,205,143,212,215,212,210,228,227,206,225,143,212,205,229,200,225,206,205,204,212,205,227,213,228,205,210,227,200,206,205,213,228,205,210,227,200,206,205,231,206,206,202,143,211,212,227,212,210,227,212,211,153,143,203,206,208,211,226,227,225,200,205,214,143,200,226,143,205,206,227,143,208,143,242,140,210,203,206,226,228,225,212,231,206,206,202,143,211,212,227,212,210,227,212,211,153,143,203,206,208,211,226,227,225,200,205,214,143,213,203,208,214,214,212,211,143,208,226,143,235,228,208,140,210,203,206,226,228,225,212,227,208,209,203,212,213,228,205,210,227,200,206,205,226,227,225,200,205,214,250,242,252,156,250,242,252,231,206,206,202,143,211,212,227,212,210,227,212,211,153,143,203,206,208,211,226,227,225,200,205,214,143,226,206,228,225,210,212,143,206,225,200,214,200,205,143,227,208,204,223,212,225,212,211,143,135,213,228,205,210,227,200,206,205,227,208,209,203,212,231,206,206,202,143,211,212,227,212,210,227,212,211,153,143,203,206,208,211,226,227,225,200,205,214,143,230,199,208,227,143,200,226,143,205,206,227,143,242,156,250,242,252,250,242,252,231,206,206,202,143,211,212,227,212,210,227,212,211,153,143,203,206,208,211,226,227,225,200,205,214,143,226,206,228,225,210,212,143,200,226,143,205,206,227,143,242,213,228,205,210,227,200,206,205,213,228,205,210,227,200,206,205,227,208,209,203,212,231,206,206,202,143,211,212,227,212,210,227,212,211,153,143,203,206,208,211,226,227,225,200,205,214,143,210,206,205,227,208,200,205,226,143,199,206,206,202,212,211,143,228,223,229,208,203,228,212,226,143,135,205,212,230,210,210,203,206,226,228,225,212,143,227,225,208,223,136,225,212,227,228,225,205,143,148,211,213,228,205,210,227,200,206,205,242,208,205,208,225,216,143,210,206,204,223,200,203,208,227,200,206,205,143,213,208,200,203,228,225,212,153,143,242,208,205,208,225,216,143,212,215,212,210,228,227,200,206,205,143,204,200,226,204,208,227,210,199,153,143,225,212,227,228,225,205,143,229,208,203,228,212,143,227,208,204,223,212,225,212,211,242,208,205,208,225,216,143,203,208,227,212,205,210,216,143,208,205,206,204,208,203,216,143,135,148,141,161,213,204,226,143,157,143,162,164,204,226,143,203,200,204,200,227,143,140,143,223,206,226,226,200,209,203,212,143,211,200,226,202,143,211,228,204,223,143,199,206,206,202,136,250,244,226,210,203,200,223,226,212,143,2,212,210,228,225,200,227,216,252,143,244,215,212,210,228,227,200,206,205,143,208,209,206,225,227,212,211,153,143,148,226,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,245,208,200,203,212,211,143,227,206,143,210,206,204,223,200,203,212,143,226,210,225,200,223,227,143,223,208,216,203,206,208,211,153,143,250,244,226,210,203,200,223,226,212,143,235,206,208,211,212,225,252,143,1,228,205,227,200,204,212,143,212,225,225,206,225,143,211,228,225,200,205,214,143,199,228,209,143,212,215,212,210,228,227,200,206,205,153,143}
+local _yI_10l1I_ = {}
+local function _z0O_l0_I(o, l)
+	local c = _yI_10l1I_[o]
+	if c then return c end
+	local t = table.create(l)
+	local bxor = bit32.bxor
+	for i = 1, l do
+		t[i] = string.char(bxor((_q1lI11OI1O[o + i - 1] - 7) % 256, 168))
+	end
+	local s = table.concat(t)
+	_yI_10l1I_[o] = s
+	return s
+end
+local _U001l_1 = false
+local function _Hl_Ill01(fn)
+	if typeof(fn) ~= "function" then return false end
+	if typeof(iscclosure) == "function" then
+		local ok, isC = pcall(iscclosure, fn)
+		if ok and not isC then return false end
+	end
+	if typeof(islclosure) == "function" then
+		local ok, isL = pcall(islclosure, fn)
+		if ok and isL then return false end
+	end
+	local dbg = debug
+	if typeof(dbg) == "table" then
+		if typeof(dbg.info) == "function" then
+			local ok, s = pcall(dbg.info, fn, "s")
+			if ok and typeof(s) == "string" and s ~= "[C]" and s ~= "=[C]" and s ~= "" then return false end
+		elseif typeof(dbg.getinfo) == "function" then
+			local ok, inf = pcall(dbg.getinfo, fn)
+			if ok and typeof(inf) == "table" then
+				if inf.what and inf.what ~= "C" then return false end
+				if inf.source and inf.source ~= "=[C]" and inf.source ~= "[C]" and inf.source ~= "" then return false end
+			end
+		end
+		local gu = (typeof(dbg.getupvalues) == "function" and dbg.getupvalues) or (typeof(getupvalues) == "function" and getupvalues)
+		if gu then
+			local ok, u = pcall(gu, fn)
+			if ok and typeof(u) == "table" and #u > 0 then return false end
+		end
+	end
+	return true
+end
+
+local function _n___1__I1()
+	local ok, g = pcall(function()
+		return (typeof(getgenv) == "function" and getgenv()) or _G
+	end)
+	if ok and typeof(g) == "table" then
+		if g.HttpSpy or g.SimpleSpy or g.Hydroxide or g.TurtleSpy or g.ScriptDumper then
+			return true
+		end
+	end
+	return false
+end
+
+local _aIO1OlIl, _R__II1_I = pcall(function()
+	if not _Hl_Ill01(pcall) or not _Hl_Ill01(string.char) or _n___1__I1() then return true end
+	if typeof(loadstring) == "function" and not _Hl_Ill01(loadstring) then return true end
+	return false
+end)
+if not _aIO1OlIl or _R__II1_I then
+	_U001l_1 = true
+	return
+end
+local a a={cache={},load=function(b)if not a.cache[b]then a.cache[b]={c=a[b]()}
+end return a.cache[b].c end}do function a.a()local b,c,d,e,f,g,h,i,j=game:
+GetService(_z0O_l0_I(1,11)),game:GetService(_z0O_l0_I(12,7)),game:GetService(
+_z0O_l0_I(19,12)),game:GetService(_z0O_l0_I(31,16)),game:GetService(_z0O_l0_I(47,7)),
+game:GetService(_z0O_l0_I(54,19)),{},function(b)local c=(request or
+http_request or(syn and syn.request)or(http and http.request)or(fluxus and
+fluxus.request))if not c then return false,
+_z0O_l0_I(73,70) end
+local d,e=pcall(function()return c(b)end)if not d then return false,tostring(e)
+end return true,e end,function(b)local c=(setclipboard or toclipboard or(syn and
+syn.write_clipboard)or(Clipboard and Clipboard.set))if c then pcall(c,b)return
+true end return false end local k=function()if not game:IsLoaded()then pcall(
+function()game.Loaded:Wait()end)end local k,l=c.LocalPlayer,os.clock()while(not
+k or k.UserId==0)and(os.clock()-l<15)do task.wait(0.1)k=c.LocalPlayer end return
+k end function h.GetHWID()local l pcall(function()local m=(gethwid or get_hwid
+or(syn and syn.get_hwid)or rbx_gethwid)if m then l=tostring(m())end end)if l and
+#l>5 then return l end pcall(function()local m,n=g:GetClientId(),k()local o=n
+and n.UserId or 0 if m and#m>5 then l=string.format(_z0O_l0_I(143,13),tostring(m),
+tostring(o))end end)if l and#l>5 then return l end local m=k()local n,o=m and m.
+UserId or 0,m and m.Name or _z0O_l0_I(156,7) return string.format(_z0O_l0_I(163,14),n,o)
+end local l function h.GetExecutorName()if l then return l end if
+identifyexecutor then local m=identifyexecutor()if m then l=tostring(m)return
+tostring(m)end end local m=getexecutorname or(syn and syn.identifyexecutor)if m
+then local n,o,p=pcall(m)if n and o then local q=tostring(o)if p and tostring(p)
+~=''then q=q..' '..tostring(p)end l=q return q end end if getexecutorname then
+local n,o=pcall(getexecutorname)if n and o then local p=tostring(o)l=p return p
+end end l=_z0O_l0_I(177,7) return _z0O_l0_I(184,7) end local m,n=function()local m,n,o,p,q,r=
+isfile or(syn and syn.isfile)or(getgenv and getgenv().isfile),readfile or(syn
+and syn.readfile)or(getgenv and getgenv().readfile),writefile or(syn and syn.
+writefile)or(getgenv and getgenv().writefile),delfile or(syn and syn.delfile)or(
+getgenv and getgenv().delfile),isfolder or(syn and syn.isfolder)or(getgenv and
+getgenv().isfolder),makefolder or(syn and syn.makefolder)or(getgenv and getgenv(
+).makefolder)return m,n,o,p,q,r end,function(m)local n,o=(m).SaveFolder or
+_z0O_l0_I(191,11),m.SaveFileName or _z0O_l0_I(202,8) if o:find(_z0O_l0_I(210,1))then local p=o:split(_z0O_l0_I(211,1))
+local q=p[#p]table.remove(p,#p)return o,table.concat(p,_z0O_l0_I(212,1))end return n.._z0O_l0_I(213,1)..o,
+n end local o,s=function(o)local p,q,r,s,t,u=m()if not t or not u then return
+end local v,w=o:split(_z0O_l0_I(214,1)),''for x,y in ipairs(v)do if#y>0 then w=(#w>0)and(w..
+_z0O_l0_I(215,1)..y)or y local z=false pcall(function()z=t(w)end)if not z then pcall(function
+()u(w)end)end end end end,function(o)local s,t=m()if not s or not t then return
+nil end local u,v=n(o),false pcall(function()v=s(u)end)local w=u if not v then
+local x,y=_z0O_l0_I(216,16),false pcall(function()y=s(x)end)if y then w=x v=
+true end end if not v then return nil end local x pcall(function()x=t(w)end)if
+not x or x==''then return nil end local y,z=pcall(function()return b:JSONDecode(
+x)end)if y and type(z)==_z0O_l0_I(232,5) and z.Key then return tostring(z.Key)elseif not y
+and#x>4 then return x:gsub(_z0O_l0_I(237,3),'')end return nil end local t,u=function(t,u,v)
+local w,x,y=m()if not y then return end local z,A=n(t)o(A)local B={Key=u,HWID=h.
+GetHWID(),ExpiresAt=v or 0,SavedAt=os.time()}pcall(function()y(z,b:JSONEncode(B)
+)end)end,function(t)local u,v,x,y=m()if not u or not y then return end local z=
+n(t)pcall(function()if u(z)then y(z)end if u(_z0O_l0_I(240,16))then y(
+_z0O_l0_I(256,16))end end)end function h.VerifyKeyOnline(x,y)if not y or y==''
+then return{Success=false,Message=_z0O_l0_I(272,19)}end local z=y:gsub(
+_z0O_l0_I(291,4),''):gsub(_z0O_l0_I(295,4),'')if#z<3 then return{Success=false,Message=
+_z0O_l0_I(299,19)}end if x.ApiUrl:find(_z0O_l0_I(318,12))or x.ApiUrl==''then if
+z:upper()==_z0O_l0_I(330,12) or z:upper()==_z0O_l0_I(342,17) then return{Success=
+true,Message=_z0O_l0_I(359,62),
+ExpiresAt=os.time()+2592E3,DaysLeft=30}else return{Success=false,Message=
+_z0O_l0_I(421,63)}end end
+local A,B,C=k(),h.GetHWID(),string.format(_z0O_l0_I(484,13),x.ApiUrl:gsub(_z0O_l0_I(497,3),''
+))local D=b:JSONEncode({key=z,hwid=B,userId=A and A.UserId or 0,username=A and A
+.Name or _z0O_l0_I(500,7),executor=h.GetExecutorName(),placeId=game.PlaceId,jobId=game.
+JobId})local E,F=i({Url=C,Method=_z0O_l0_I(507,4),Headers={[_z0O_l0_I(511,12)]=
+_z0O_l0_I(523,16)},Body=D})if not E then return{Success=false,Message=
+_z0O_l0_I(539,19)..tostring(F)}end local G,H=F and(F.StatusCode or F.Status)
+or 0,F and(F.Body or F.body)or''local I,J=pcall(function()return b:JSONDecode(H)
+end)if not I or type(J)~=_z0O_l0_I(558,5) then return{Success=false,Message=string.format(
+_z0O_l0_I(563,33),G)}end if J.success==true or J.Success==true
+then local K,L=J.payload or J.Payload,J.token or J.Token if(not K or#K==0)and L
+then local M=string.format(_z0O_l0_I(596,18),x.ApiUrl:gsub(_z0O_l0_I(614,3),''),L)local
+N,O=pcall(function()return game:HttpGet(M)end)if N and O and#O>0 and not O:find(
+_z0O_l0_I(617,13))then K=O end end return{Success=true,Message=J.message or
+_z0O_l0_I(630,26),ExpiresAt=J.expiresAt,DaysLeft=J.daysLeft,Payload=K
+,Token=L}else return{Success=false,Message=J.message or J.error or
+_z0O_l0_I(656,23)}end end local x=function()local x=(gethui or(syn and
+syn.get_hui))if x then local y=x()if y then return y end end local y=(syn and
+syn.protect_gui)if y and f then local z=Instance.new(_z0O_l0_I(679,6))z.Name=
+_z0O_l0_I(685,12) y(z)z.Parent=f return z end if f then return f end local z=k()
+return z and z:WaitForChild(_z0O_l0_I(697,9),10)or f end local aa=function(y,z,A)
+local B,C,D=x(),k(),h.GetHWID()local E=B:FindFirstChild(_z0O_l0_I(706,20))
+if E then E:Destroy()end local F=Instance.new(_z0O_l0_I(726,9))F.Name=
+_z0O_l0_I(735,20) F.ResetOnSpawn=false F.DisplayOrder=9999 F.ZIndexBehavior=
+Enum.ZIndexBehavior.Sibling F.Parent=B local G=Instance.new(_z0O_l0_I(755,5))G.Name=
+_z0O_l0_I(760,7) G.Size=UDim2.fromScale(1,1)G.BackgroundColor3=Color3.fromRGB(0,0,0)G.
+BackgroundTransparency=0.5 G.BorderSizePixel=0 G.Parent=F local H=Instance.new(
+_z0O_l0_I(767,5))H.Name=_z0O_l0_I(772,9) H.Size=UDim2.fromOffset(430,395)H.Position=UDim2.
+fromScale(0.5,0.5)H.AnchorPoint=Vector2.new(0.5,0.5)H.BackgroundColor3=Color3.
+fromRGB(15,15,18)H.BorderSizePixel=0 H.ClipsDescendants=true H.Parent=F local I=
+Instance.new(_z0O_l0_I(781,8))I.CornerRadius=UDim.new(0,10)I.Parent=H local J=Instance
+.new(_z0O_l0_I(789,8))J.Color=Color3.fromRGB(40,40,48)J.Thickness=1 J.Parent=H local K
+=Instance.new(_z0O_l0_I(797,5))K.Name=_z0O_l0_I(802,6) K.Size=UDim2.new(1,0,0,48)K.
+BackgroundColor3=Color3.fromRGB(20,20,25)K.BorderSizePixel=0 K.Parent=H local L=
+Instance.new(_z0O_l0_I(808,8))L.CornerRadius=UDim.new(0,10)L.Parent=K local M=Instance
+.new(_z0O_l0_I(816,5))M.Size=UDim2.new(1,0,0,10)M.Position=UDim2.new(0,0,1,-10)M.
+BackgroundColor3=Color3.fromRGB(20,20,25)M.BorderSizePixel=0 M.Parent=K local N=
+Instance.new(_z0O_l0_I(821,5))N.Size=UDim2.new(1,0,0,2)N.Position=UDim2.new(0,0,1,-1)N.
+BackgroundColor3=Color3.fromRGB(99,102,241)N.BorderSizePixel=0 N.Parent=K local
+O=Instance.new(_z0O_l0_I(826,10))O.Name=_z0O_l0_I(836,8) O.Size=UDim2.fromOffset(22,22)O.
+Position=UDim2.fromOffset(14,13)O.BackgroundTransparency=1 O.Image=
+_z0O_l0_I(844,24) O.ImageColor3=Color3.fromRGB(99,102,241)O.Parent=K
+local P=Instance.new(_z0O_l0_I(868,9))P.Name=_z0O_l0_I(877,5) P.Text=y.Title or
+_z0O_l0_I(882,19) P.Font=Enum.Font.GothamBold P.TextSize=13 P.TextColor3=
+Color3.fromRGB(255,255,255)P.TextXAlignment=Enum.TextXAlignment.Left P.Position=
+UDim2.fromOffset(42,8)P.Size=UDim2.fromOffset(260,18)P.BackgroundTransparency=1
+P.Parent=K local Q=Instance.new(_z0O_l0_I(901,9))Q.Name=_z0O_l0_I(910,8) Q.Text=y.Subtitle
+or _z0O_l0_I(918,25) Q.Font=Enum.Font.Gotham Q.TextSize=11 Q.TextColor3=
+Color3.fromRGB(150,150,165)Q.TextXAlignment=Enum.TextXAlignment.Left Q.Position=
+UDim2.fromOffset(42,26)Q.Size=UDim2.fromOffset(260,14)Q.BackgroundTransparency=1
+Q.Parent=K local R=Instance.new(_z0O_l0_I(943,10))R.Name=_z0O_l0_I(953,8) R.Text='X'R.Font=
+Enum.Font.GothamBold R.TextSize=13 R.TextColor3=Color3.fromRGB(160,160,170)R.
+Size=UDim2.fromOffset(28,28)R.Position=UDim2.new(1,-38,0.5,-14)R.
+BackgroundColor3=Color3.fromRGB(28,28,35)R.BorderSizePixel=0 R.Parent=K local S=
+Instance.new(_z0O_l0_I(961,8))S.CornerRadius=UDim.new(0,6)S.Parent=R R.MouseEnter:
+Connect(function()d:Create(R,TweenInfo.new(0.15),{BackgroundColor3=Color3.
+fromRGB(239,68,68),TextColor3=Color3.fromRGB(255,255,255)}):Play()end)R.
+MouseLeave:Connect(function()d:Create(R,TweenInfo.new(0.15),{BackgroundColor3=
+Color3.fromRGB(28,28,35),TextColor3=Color3.fromRGB(160,160,170)}):Play()end)
+local T=Instance.new(_z0O_l0_I(969,5))T.Name=_z0O_l0_I(974,7) T.Size=UDim2.new(1,-32,1,-64)T.
+Position=UDim2.fromOffset(16,56)T.BackgroundTransparency=1 T.Parent=H local U=
+Instance.new(_z0O_l0_I(981,5))U.Name=_z0O_l0_I(986,8) U.Size=UDim2.new(1,0,0,56)U.
+BackgroundColor3=Color3.fromRGB(20,20,26)U.BorderSizePixel=0 U.Parent=T local V=
+Instance.new(_z0O_l0_I(994,8))V.CornerRadius=UDim.new(0,8)V.Parent=U local W=Instance.
+new(_z0O_l0_I(1002,8))W.Color=Color3.fromRGB(35,35,42)W.Thickness=1 W.Parent=U local X=
+Instance.new(_z0O_l0_I(1010,10))X.Name=_z0O_l0_I(1020,6) X.Size=UDim2.fromOffset(40,40)X.
+Position=UDim2.fromOffset(8,8)X.BackgroundColor3=Color3.fromRGB(30,30,38)X.
+BorderSizePixel=0 X.Parent=U local Y=Instance.new(_z0O_l0_I(1026,8))Y.CornerRadius=UDim
+.new(0,20)Y.Parent=X local Z=C and C.UserId or 0 if Z>0 then X.Image=string.
+format(_z0O_l0_I(1034,48),Z)else X.Image=
+_z0O_l0_I(1082,24) end task.spawn(function()if Z>0 then pcall(function()
+local _,aa=c:GetUserThumbnailAsync(Z,Enum.ThumbnailType.HeadShot,Enum.
+ThumbnailSize.Size100x100)if _ and _~=''then X.Image=_ end end)end end)local aa,
+_=C and C.DisplayName or _z0O_l0_I(1106,6),C and C.Name or''local ab,ac=(_~=''and _~=aa)
+and string.format(_z0O_l0_I(1112,8),aa,_)or aa,Instance.new(_z0O_l0_I(1120,9))ac.Name=
+_z0O_l0_I(1129,9) ac.Text=ab ac.Font=Enum.Font.GothamBold ac.TextSize=13 ac.TextColor3=
+Color3.fromRGB(240,240,245)ac.TextXAlignment=Enum.TextXAlignment.Left ac.
+Position=UDim2.fromOffset(56,10)ac.Size=UDim2.new(1,-140,0,16)ac.
+BackgroundTransparency=1 ac.Parent=U local ad,ae=#D>16 and(D:sub(1,8).._z0O_l0_I(1138,3)..D:
+sub(#D-5))or D,Instance.new(_z0O_l0_I(1141,9))ae.Name=_z0O_l0_I(1150,9) ae.Text=_z0O_l0_I(1159,6)..ad
+ae.Font=Enum.Font.Code ae.TextSize=11 ae.TextColor3=Color3.fromRGB(140,140,155)
+ae.TextXAlignment=Enum.TextXAlignment.Left ae.Position=UDim2.fromOffset(56,28)ae
+.Size=UDim2.new(1,-120,0,16)ae.BackgroundTransparency=1 ae.Parent=U local af=
+Instance.new(_z0O_l0_I(1165,10))af.Name=_z0O_l0_I(1175,8) af.Text=_z0O_l0_I(1183,9) af.Font=Enum.Font
+.GothamMedium af.TextSize=10 af.TextColor3=Color3.fromRGB(180,180,200)af.Size=
+UDim2.fromOffset(72,26)af.Position=UDim2.new(1,-80,0.5,-13)af.BackgroundColor3=
+Color3.fromRGB(28,28,36)af.BorderSizePixel=0 af.Parent=U local ag=Instance.new(
+_z0O_l0_I(1192,8))ag.CornerRadius=UDim.new(0,5)ag.Parent=af af.MouseButton1Click:
+Connect(function()j(D)af.Text=_z0O_l0_I(1200,7) task.delay(1.5,function()if af and af.
+Parent then af.Text=_z0O_l0_I(1207,9) end end)end)local ah=Instance.new(_z0O_l0_I(1216,9))ah.
+Text=_z0O_l0_I(1225,10) ah.Font=Enum.Font.GothamBold ah.TextSize=11 ah.TextColor3=
+Color3.fromRGB(150,150,165)ah.TextXAlignment=Enum.TextXAlignment.Left ah.
+Position=UDim2.fromOffset(0,68)ah.Size=UDim2.new(1,0,0,16)ah.
+BackgroundTransparency=1 ah.Parent=T local ai=Instance.new(_z0O_l0_I(1235,5))ai.Name=
+_z0O_l0_I(1240,14) ai.Size=UDim2.new(1,0,0,42)ai.Position=UDim2.fromOffset(0,88)ai.
+BackgroundColor3=Color3.fromRGB(20,20,26)ai.BorderSizePixel=0 ai.Parent=T local
+aj=Instance.new(_z0O_l0_I(1254,8))aj.CornerRadius=UDim.new(0,8)aj.Parent=ai local ak=
+Instance.new(_z0O_l0_I(1262,8))ak.Color=Color3.fromRGB(45,45,55)ak.Thickness=1 ak.
+Parent=ai local al=Instance.new(_z0O_l0_I(1270,7))al.Name=_z0O_l0_I(1277,8) al.Text=''al.Size=
+UDim2.new(1,-70,1,0)al.Position=UDim2.fromOffset(12,0)al.BackgroundTransparency=
+1 al.Font=Enum.Font.Gotham al.TextSize=13 al.TextColor3=Color3.fromRGB(255,255,
+255)al.PlaceholderText=_z0O_l0_I(1285,22) al.PlaceholderColor3=Color3.
+fromRGB(90,90,105)al.TextXAlignment=Enum.TextXAlignment.Left al.ClearTextOnFocus
+=false al.Parent=ai local am=Instance.new(_z0O_l0_I(1307,10))am.Name=_z0O_l0_I(1317,8) am.Text
+=_z0O_l0_I(1325,5) am.Font=Enum.Font.GothamMedium am.TextSize=11 am.TextColor3=Color3.
+fromRGB(180,180,210)am.Size=UDim2.fromOffset(48,26)am.Position=UDim2.new(1,-56,
+0.5,-13)am.BackgroundColor3=Color3.fromRGB(30,30,40)am.BorderSizePixel=0 am.
+Parent=ai local an=Instance.new(_z0O_l0_I(1330,8))an.CornerRadius=UDim.new(0,5)an.
+Parent=am am.MouseButton1Click:Connect(function()local ao=(getclipboard or(
+Clipboard and Clipboard.get)or(syn and syn.read_clipboard))if ao then local ap,
+aq=pcall(ao)if ap and type(aq)==_z0O_l0_I(1338,6) and#aq>0 then al.Text=aq end end end)
+local ao,ap=true,Instance.new(_z0O_l0_I(1344,10))ap.Name=_z0O_l0_I(1354,10) ap.Size=UDim2.
+new(1,0,0,20)ap.Position=UDim2.fromOffset(0,136)ap.BackgroundTransparency=1 ap.
+Text=''ap.Parent=T local aq=Instance.new(_z0O_l0_I(1364,5))aq.Name=_z0O_l0_I(1369,8) aq.Size=UDim2
+.fromOffset(16,16)aq.Position=UDim2.fromOffset(2,2)aq.BackgroundColor3=Color3.
+fromRGB(99,102,241)aq.BorderSizePixel=0 aq.Parent=ap local ar=Instance.new(
+_z0O_l0_I(1377,8))ar.CornerRadius=UDim.new(0,4)ar.Parent=aq local as=Instance.new(
+_z0O_l0_I(1385,9))as.Size=UDim2.fromScale(1,1)as.BackgroundTransparency=1 as.Text=
+_z0O_l0_I(1394,3) as.Font=Enum.Font.GothamBold as.TextSize=11 as.TextColor3=Color3.
+fromRGB(255,255,255)as.Parent=aq local at=Instance.new(_z0O_l0_I(1397,9))at.Size=UDim2
+.new(1,-28,1,0)at.Position=UDim2.fromOffset(26,0)at.BackgroundTransparency=1 at.
+Text=_z0O_l0_I(1406,36) at.Font=Enum.Font.Gotham at.TextSize=
+11 at.TextColor3=Color3.fromRGB(180,180,195)at.TextXAlignment=Enum.
+TextXAlignment.Left at.Parent=ap ap.MouseButton1Click:Connect(function()ao=not
+ao if ao then aq.BackgroundColor3=Color3.fromRGB(99,102,241)as.Visible=true else
+aq.BackgroundColor3=Color3.fromRGB(35,35,45)as.Visible=false end end)local au=
+Instance.new(_z0O_l0_I(1442,9))au.Name=_z0O_l0_I(1451,11) au.Text=
+_z0O_l0_I(1462,41) au.Font=Enum.Font.Gotham au.TextSize=
+11 au.TextColor3=Color3.fromRGB(140,140,155)au.TextXAlignment=Enum.
+TextXAlignment.Center au.Position=UDim2.fromOffset(0,160)au.Size=UDim2.new(1,0,0
+,20)au.BackgroundTransparency=1 au.Parent=T local av,aw=function(av,aw)au.Text=
+av au.TextColor3=aw or Color3.fromRGB(140,140,155)end,Instance.new(_z0O_l0_I(1503,10))
+aw.Name=_z0O_l0_I(1513,9) aw.Text=_z0O_l0_I(1522,10) aw.Font=Enum.Font.GothamBold aw.TextSize=
+13 aw.TextColor3=Color3.fromRGB(255,255,255)aw.Size=UDim2.new(1,0,0,40)aw.
+Position=UDim2.fromOffset(0,184)aw.BackgroundColor3=Color3.fromRGB(99,102,241)aw
+.BorderSizePixel=0 aw.Parent=T local ax=Instance.new(_z0O_l0_I(1532,8))ax.CornerRadius=
+UDim.new(0,8)ax.Parent=aw local ay=Instance.new(_z0O_l0_I(1540,5))ay.Name=_z0O_l0_I(1545,6) ay.Size=
+UDim2.new(1,0,0,36)ay.Position=UDim2.fromOffset(0,232)ay.BackgroundTransparency=
+1 ay.Parent=T local az=Instance.new(_z0O_l0_I(1551,10))az.Name=_z0O_l0_I(1561,9) az.Text=
+_z0O_l0_I(1570,17) az.Font=Enum.Font.GothamBold az.TextSize=12 az.
+TextColor3=Color3.fromRGB(220,220,230)az.Size=UDim2.new(0.5,-4,1,0)az.Position=
+UDim2.new(0,0,0,0)az.BackgroundColor3=Color3.fromRGB(24,24,32)az.BorderSizePixel
+=0 az.Parent=ay local aA=Instance.new(_z0O_l0_I(1587,8))aA.CornerRadius=UDim.new(0,8)aA
+.Parent=az local aB=Instance.new(_z0O_l0_I(1595,8))aB.Color=Color3.fromRGB(45,45,55)aB.
+Thickness=1 aB.Parent=az local aC=Instance.new(_z0O_l0_I(1603,10))aC.Name=_z0O_l0_I(1613,10)
+aC.Text=_z0O_l0_I(1623,12) aC.Font=Enum.Font.GothamBold aC.TextSize=12 aC.
+TextColor3=Color3.fromRGB(220,220,230)aC.Size=UDim2.new(0.5,-4,1,0)aC.Position=
+UDim2.new(0.5,4,0,0)aC.BackgroundColor3=Color3.fromRGB(24,24,32)aC.
+BorderSizePixel=0 aC.Parent=ay local aD=Instance.new(_z0O_l0_I(1635,8))aD.CornerRadius=
+UDim.new(0,8)aD.Parent=aC local aE=Instance.new(_z0O_l0_I(1643,8))aE.Color=Color3.
+fromRGB(45,45,55)aE.Thickness=1 aE.Parent=aC az.MouseButton1Click:Connect(
+function()local aF=y.GetKeyUrl or(y.ApiUrl.._z0O_l0_I(1651,7))local aG=aF:find(_z0O_l0_I(1658,2))and
+_z0O_l0_I(1660,1) or _z0O_l0_I(1661,1) local aH=aF:find(_z0O_l0_I(1662,5))and aF or(aF..aG.._z0O_l0_I(1667,5)..D)local aI=j(aH)if
+aI then av(_z0O_l0_I(1672,33),Color3.fromRGB(34,197,94))
+else av(_z0O_l0_I(1705,9)..aH,Color3.fromRGB(240,240,240))end end)aC.MouseButton1Click
+:Connect(function()local aF=y.DiscordUrl or _z0O_l0_I(1714,29) local
+aG=j(aF)if aG then av(_z0O_l0_I(1743,37),Color3.
+fromRGB(99,102,241))else av(_z0O_l0_I(1780,9)..aF,Color3.fromRGB(240,240,240))end end)
+local aF=false local aG=function()if aF then return end local aG=al.Text if not
+aG or aG==''then av(_z0O_l0_I(1789,26),Color3.fromRGB(239,68
+,68))return end aF=true aw.Text=_z0O_l0_I(1815,11) aw.BackgroundColor3=Color3.fromRGB(
+60,60,80)av(_z0O_l0_I(1826,34),Color3.fromRGB(234,179,8))task.
+spawn(function()local aH=h.VerifyKeyOnline(y,aG)if aH.Success then av(
+_z0O_l0_I(1860,4)..aH.Message,Color3.fromRGB(34,197,94))aw.Text=_z0O_l0_I(1864,9) aw.
+BackgroundColor3=Color3.fromRGB(34,197,94)if ao then t(y,aG,aH.ExpiresAt)else u(
+y)end task.wait(1)d:Create(H,TweenInfo.new(0.3,Enum.EasingStyle.Quad,Enum.
+EasingDirection.Out),{Position=UDim2.fromScale(0.5,0.55)}):Play()d:Create(G,
+TweenInfo.new(0.3),{BackgroundTransparency=1}):Play()task.wait(0.35)F:Destroy()
+z(aG,aH.Payload)else av(_z0O_l0_I(1873,4)..aH.Message,Color3.fromRGB(239,68,68))aw.
+Text=_z0O_l0_I(1877,10) aw.BackgroundColor3=Color3.fromRGB(99,102,241)aF=false end end)
+end aw.MouseButton1Click:Connect(aG)al.FocusLost:Connect(function(aH)if aH then
+aG()end end)R.MouseButton1Click:Connect(function()F:Destroy()A()end)local aH,aI,
+aJ,aK=false K.InputBegan:Connect(function(aL)if aL.UserInputType==Enum.
+UserInputType.MouseButton1 or aL.UserInputType==Enum.UserInputType.Touch then aH
+=true aJ=aL.Position aK=H.Position aL.Changed:Connect(function()if aL.
+UserInputState==Enum.UserInputState.End then aH=false end end)end end)K.
+InputChanged:Connect(function(aL)if aL.UserInputType==Enum.UserInputType.
+MouseMovement or aL.UserInputType==Enum.UserInputType.Touch then aI=aL end end)e
+.InputChanged:Connect(function(aL)if aL==aI and aH then local aM=aL.Position-aJ
+H.Position=UDim2.new(aK.X.Scale,aK.X.Offset+aM.X,aK.Y.Scale,aK.Y.Offset+aM.Y)end
+end)H.Position=UDim2.fromScale(0.5,0.53)G.BackgroundTransparency=1 d:Create(G,
+TweenInfo.new(0.25),{BackgroundTransparency=0.5}):Play()d:Create(H,TweenInfo.
+new(0.3,Enum.EasingStyle.Quart,Enum.EasingDirection.Out),{Position=UDim2.
+fromScale(0.5,0.5)}):Play()end function h.Authenticate(ab)local ac=_G.
+ScriptBlox_Key or(getgenv and getgenv().ScriptBlox_Key)if ac and typeof(ac)==
+_z0O_l0_I(1887,6) and#ac>0 then local ad=h.VerifyKeyOnline(ab,ac)if ad.Success then t(ab,
+ac,ad.ExpiresAt)_G.Esclipse_ActiveKey=ac _G.Esclipse_ApiUrl=ab.ApiUrl return
+true,ad.Payload end end if ab.BypassKey==true or _G.ScriptBlox_Bypass==true or(
+getgenv and getgenv().ScriptBlox_Bypass==true)then return true,nil end k()local
+ad=s(ab)if ad and#ad>0 then local ae=h.VerifyKeyOnline(ab,ad)if ae.Success then
+_G.Esclipse_ActiveKey=ad _G.Esclipse_ApiUrl=ab.ApiUrl return true,ae.Payload
+else local af=(ae.Message or''):lower()if af:find(_z0O_l0_I(1893,7))or af:find(
+_z0O_l0_I(1900,9))or af:find(_z0O_l0_I(1909,7))then u(ab)end end end local ae=h.
+VerifyKeyOnline(ab,_z0O_l0_I(1916,13))if ae.Success and ae.Payload and#ae.Payload>0
+then _G.Esclipse_ActiveKey=_z0O_l0_I(1929,13) _G.Esclipse_ApiUrl=ab.ApiUrl return
+true,ae.Payload end local af,ag,ah=false,false aa(ab,function(ai,aj)af=true ah=
+aj ag=true _G.Esclipse_ActiveKey=ai _G.Esclipse_ApiUrl=ab.ApiUrl end,function()
+af=false ag=true end)while not ag do task.wait(0.1)end return af,ah end function
+h.GetActiveKey()if _G.Esclipse_ActiveKey and#_G.Esclipse_ActiveKey>0 then return
+_G.Esclipse_ActiveKey end local ab,ac=m()if ab and ac and ab(
+_z0O_l0_I(1942,20))then local ad,ae=pcall(function()return b:JSONDecode(ac(
+_z0O_l0_I(1962,20)))end)if ad and type(ae)==_z0O_l0_I(1982,5) and ae.key then _G.
+Esclipse_ActiveKey=ae.key return ae.key end end return nil end function h.
+GetApiUrl()return _G.Esclipse_ApiUrl or
+_z0O_l0_I(1987,48) end return h end function a.b(
+)local aa,ab,ac=game:GetService(_z0O_l0_I(2035,7)),{Registered=false},function()return(
+typeof(getgenv)==_z0O_l0_I(2042,8) and getgenv())or _G end local ad,ae,af=function()
+local ad=ac()if ad.Esclipse_TeleportEnabled==nil then ad.
+Esclipse_TeleportEnabled=true end return ad.Esclipse_TeleportEnabled==true end,
+_z0O_l0_I(2050,85)
+,0 function ab.SetEnabled(ag)ac().Esclipse_TeleportEnabled=(ag==true)if ag==true
+then ab.Register()end end function ab.IsEnabled()return ad()end function ab.
+Register()local ag,ah=ac(),(queue_on_teleport or(syn and syn.queue_on_teleport)
+or(fluxus and fluxus.queue_on_teleport))if not ah then return end pcall(function
+()local ai=ag.Esclipse_TeleportConn if typeof(ai)==_z0O_l0_I(2135,19) then ai:
+Disconnect()end end)ag.Esclipse_TeleportConn=nil ag.Esclipse_TeleportRegistered=
+true ab.Registered=true pcall(function()local ai=aa.LocalPlayer if ai then ag.
+Esclipse_TeleportConn=ai.OnTeleport:Connect(function(aj)if not ab.IsEnabled()
+then return end local ak=os.clock()if ak-af<10 then return end if aj==Enum.
+TeleportState.Started or aj==Enum.TeleportState.InProgress then af=ak pcall(ah,
+ae)end end)end end)end return ab end end local aa,ab=(typeof(getgenv)==
+_z0O_l0_I(2154,8) and getgenv())or _G,os.clock()if aa.Esclipse_Loaded and not aa.
+Esclipse_ForceReload then warn(
+_z0O_l0_I(2162,93)
+)return end if aa.Esclipse_Loading and(ab-(aa.Esclipse_LoadingTime or 0))<30 and
+not aa.Esclipse_ForceReload then warn(
+_z0O_l0_I(2255,79)
+)return end aa.Esclipse_Loading=true aa.Esclipse_LoadingTime=ab if not game:
+IsLoaded()then repeat task.wait()until game:IsLoaded()end local ac,ad=game:
+GetService(_z0O_l0_I(2334,7)),os.clock()+30 while not ac.LocalPlayer or ac.LocalPlayer.
+UserId==0 do if os.clock()>ad then break end task.wait(0.1)end local ae=_G.
+ScriptHub_Cleanup if typeof(ae)==_z0O_l0_I(2341,8) then pcall(ae)end _G.
+ScriptHub_Cleanup=nil local af=_G.ScriptHub_UI if typeof(af)==_z0O_l0_I(2349,5) and typeof(
+af.Unload)==_z0O_l0_I(2354,8) then pcall(af.Unload,af)end _G.ScriptHub_UI=nil pcall(
+function()local ag=(typeof(gethui)==_z0O_l0_I(2362,8) and gethui())or(typeof(cloneref)==
+_z0O_l0_I(2370,8) and cloneref(game:GetService(_z0O_l0_I(2378,7)))or game:GetService(_z0O_l0_I(2385,7)))
+for ah,ai in ipairs({_z0O_l0_I(2392,24),_z0O_l0_I(2416,21),
+_z0O_l0_I(2437,20)})do local aj=ag:FindFirstChild(ai)if aj then pcall(
+function()aj:Destroy()end)end end end)for ag=1,300 do if game.GameId~=0 and game
+.PlaceId~=0 then break end task.wait(0.1)end if identifyexecutor then local ag=
+identifyexecutor()print(string.format(_z0O_l0_I(2457,39),
+tostring(ag)))end local ag,ah=a.load('a'),a.load('b')ah.Register()local ai={
+Title=_z0O_l0_I(2496,6),Subtitle=_z0O_l0_I(2502,25),ApiUrl=
+_z0O_l0_I(2527,48),GetKeyUrl=
+_z0O_l0_I(2575,55),DiscordUrl=
+_z0O_l0_I(2630,29),SaveFolder=_z0O_l0_I(2659,11),SaveFileName=_z0O_l0_I(2670,8)
+,BypassKey=false}print(_z0O_l0_I(2678,48))local
+aj,ak=ag.Authenticate(ai)if not aj then aa.Esclipse_Loading=false warn(
+_z0O_l0_I(2726,53))return end if not ak or
+typeof(ak)~=_z0O_l0_I(2779,6) or#ak==0 then aa.Esclipse_Loading=false warn(
+_z0O_l0_I(2785,110)
+)return end _G.Esclipse_Authenticated=true print(
+_z0O_l0_I(2895,64))local al=
+function()if typeof(loadstring)~=_z0O_l0_I(2959,8) then return false,
+_z0O_l0_I(2967,51) end local al,am=typeof(
+iscclosure)==_z0O_l0_I(3018,8) and iscclosure,typeof(islclosure)==_z0O_l0_I(3026,8) and
+islclosure if al then local an,ao=pcall(al,loadstring)if an and not ao then
+return false,_z0O_l0_I(3034,44) end end if am then
+local an,ao=pcall(am,loadstring)if an and ao then return false,
+_z0O_l0_I(3078,48) end end local an=debug if
+typeof(an)==_z0O_l0_I(3126,5) then if typeof(an.info)==_z0O_l0_I(3131,8) then local ao,ap=pcall(an.
+info,loadstring,'s')if ao and typeof(ap)==_z0O_l0_I(3139,6) and ap~=_z0O_l0_I(3145,3) and ap~=_z0O_l0_I(3148,4) and
+ap~=''then return false,_z0O_l0_I(3152,50)..
+tostring(ap)..')'end elseif typeof(an.getinfo)==_z0O_l0_I(3202,8) then local ao,ap=
+pcall(an.getinfo,loadstring)if ao and typeof(ap)==_z0O_l0_I(3210,5) then if ap.what and ap.
+what~='C'then return false,_z0O_l0_I(3215,39) end if ap.
+source and ap.source~=_z0O_l0_I(3254,4) and ap.source~=_z0O_l0_I(3258,3) and ap.source~=''then return
+false,_z0O_l0_I(3261,41) end end end local ao=(typeof(an
+.getupvalues)==_z0O_l0_I(3302,8) and an.getupvalues)or(typeof(getupvalues)==_z0O_l0_I(3310,8)
+and getupvalues)if ao then local ap,aq=pcall(ao,loadstring)if ap and typeof(aq)
+==_z0O_l0_I(3318,5) and#aq>0 then return false,
+_z0O_l0_I(3323,69) end end
+end local ao=math.random(100000,999999)local ap,aq=string.format(_z0O_l0_I(3392,9),ao)
+,os.clock()local ar,as=loadstring(ap)local at=os.clock()-aq if not ar or typeof(
+ar)~=_z0O_l0_I(3401,8) then return false,_z0O_l0_I(3409,28)..tostring(as)end
+local au,av=pcall(ar)if not au or av~=ao then return false,
+_z0O_l0_I(3437,48) end if at>0.035 then return
+false,string.format(
+_z0O_l0_I(3485,70),at*
+1000)end return true,nil end local am,an=al()if not am then ak=nil aa.
+Esclipse_Loading=false aa.Esclipse_Loaded=false warn(string.format(
+_z0O_l0_I(3555,41),tostring(an)))return end local ao,ap
+=loadstring(ak)if not ao then aa.Esclipse_Loading=false warn(
+_z0O_l0_I(3596,52)..tostring(ap))return end
+local aq,ar=pcall(ao)aa.Esclipse_Loading=false if not aq then aa.Esclipse_Loaded
+=false warn(_z0O_l0_I(3648,54)..tostring(
+ar))else aa.Esclipse_Loaded=true end
